@@ -2,7 +2,7 @@ module github.com/zfrank/tfprune
 
 go 1.27.3
 
-require github.com/hashicorp/hcl/v2 v2.25.0
+require github.com/hashicorp/hcl/v2 v2.26.0
 
 require (
 	github.com/agext/levenshtein v1.2.3 // indirect
